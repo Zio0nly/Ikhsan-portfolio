@@ -173,12 +173,14 @@ function App() {
   </div>
 
   <div className="about-content">
+    
+  <div className="about-image">
+    <img
+      src="/images/profile.webp"
+      alt="Portrait of Ikhsan Fajarianto"
+    />
+  </div>
 
-    <div className="about-image">
-      <div className="image-placeholder">
-        YOUR PHOTO
-      </div>
-    </div>
 
     <div className="about-text">
       <h3>Hi, I'm Ikhsan Fajarianto.</h3>
@@ -402,7 +404,7 @@ function App() {
   </p>
 
   <a
-    href="mailto:EMAIL_KAMU@example.com"
+    href="mailto:ikhsanfajarianto5@gmail.com"
     className="contact-button"
   >
     GET IN TOUCH <span>↗</span>
